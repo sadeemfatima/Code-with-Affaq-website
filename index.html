@@ -4,8 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Code With Affaq — Learn. Build. Get Hired.</title>
+<link rel="icon" href="favicon.ico?v=3">
+<link rel="shortcut icon" href="favicon.ico?v=3">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=3">
+<link rel="icon" type="image/png" sizes="512x512" href="favicon.png?v=3">
+<link rel="apple-touch-icon" href="favicon.png?v=3">
 <link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
 </head>
 <body>
 
@@ -16,11 +20,11 @@
       <li><a href="#offer">Courses</a></li>
       <li><a href="#internship">Internship</a></li>
       <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#soon">Coming Soon</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <a href="https://www.youtube.com/@affaqkhan020" target="_blank" rel="noopener" class="btn btn-primary">Subscribe on YouTube</a>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
       </button>
@@ -47,16 +51,27 @@
       </div>
     </div>
 
-    <div class="terminal">
-      <div class="terminal-bar">
-        <span class="terminal-dot red"></span>
-        <span class="terminal-dot yellow"></span>
-        <span class="terminal-dot green"></span>
-        <span class="terminal-title">affaq@codewithaffaq: ~</span>
+    <div class="hero-visual">
+      <div class="visual-glow-a"></div>
+      <div class="visual-glow-b"></div>
+
+      <div class="photo-showcase">
+        <div class="showcase-ring">
+          <div class="showcase-frame showcase-frame--logo">
+            <img src="coding website logo_favicon.jpeg" alt="Code With Affaq logo">
+          </div>
+        </div>
       </div>
-      <div class="terminal-body" id="terminalBody">
-        <div class="line">$ whoami</div>
-      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="stats-bar reveal">
+    <div class="stats-row">
+      <div class="stat"><strong>5+</strong><span>Tech Tracks</span></div>
+      <div class="stat"><strong>100%</strong><span>Free on YouTube</span></div>
+      <div class="stat"><strong>2026</strong><span>Founded</span></div>
+      <div class="stat"><strong>Islamabad</strong><span>Based</span></div>
     </div>
   </section>
 
@@ -78,17 +93,20 @@
         <h3>Frontend & Backend Engineering</h3>
         <p>Build responsive UIs and robust APIs, and understand how they connect end to end.</p>
       </div>
-      <div class="offer-card reveal">
+      <div class="offer-card coming-soon reveal">
+        <span class="offer-badge">Coming Soon</span>
         <div class="offer-icon">🤖</div>
         <h3>AI & Modern Dev Tools</h3>
         <p>Practical AI integration and the modern tooling professional developers rely on daily.</p>
       </div>
-      <div class="offer-card reveal">
+      <div class="offer-card coming-soon reveal">
+        <span class="offer-badge">Coming Soon</span>
         <div class="offer-icon">☁️</div>
         <h3>DevOps & Cloud Fundamentals</h3>
         <p>Deployment pipelines, containers, and cloud basics every engineer should know.</p>
       </div>
-      <div class="offer-card reveal">
+      <div class="offer-card coming-soon reveal">
+        <span class="offer-badge">Coming Soon</span>
         <div class="offer-icon">🔗</div>
         <h3>Blockchain & Web3</h3>
         <p>Smart contracts and decentralized app development, taught from first principles.</p>
@@ -160,6 +178,90 @@
     </div>
   </section>
 
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-head reveal">
+      <div class="section-tag mono">// student voices</div>
+      <h2>What Learners <span class="accent">Are Saying</span></h2>
+      <p>Real feedback from the community — replace these with your own student testimonials.</p>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Add a testimonial from a student here — what they learned and how it helped them."</p>
+        <div class="testimonial-person">
+          <div class="avatar">S</div>
+          <div><strong>Student Name</strong><span>Full-Stack Track</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Add a testimonial from a student here — what they learned and how it helped them."</p>
+        <div class="testimonial-person">
+          <div class="avatar">S</div>
+          <div><strong>Student Name</strong><span>Internship Program</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Add a testimonial from a student here — what they learned and how it helped them."</p>
+        <div class="testimonial-person">
+          <div class="avatar">S</div>
+          <div><strong>Student Name</strong><span>AI & Dev Tools Track</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / FOUNDER -->
+  <section id="about">
+    <div class="about-wrap">
+      <div class="about-photo reveal">
+        <div class="about-glow"></div>
+        <div class="about-ring">
+          <div class="about-frame">
+            <svg viewBox="0 0 220 270" xmlns="http://www.w3.org/2000/svg" class="about-illustration">
+              <defs>
+                <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#4f46e5"/>
+                  <stop offset="100%" stop-color="#16a34a"/>
+                </linearGradient>
+              </defs>
+              <rect width="220" height="270" fill="url(#bgGrad)"/>
+              <circle cx="34" cy="36" r="20" fill="#ffffff" opacity="0.08"/>
+              <circle cx="196" cy="230" r="34" fill="#ffffff" opacity="0.08"/>
+              <circle cx="185" cy="46" r="10" fill="#ffffff" opacity="0.12"/>
+
+              <!-- laptop -->
+              <rect x="55" y="150" width="110" height="70" rx="8" fill="#0f172a" opacity="0.92"/>
+              <rect x="63" y="158" width="94" height="50" rx="3" fill="#10162b"/>
+              <text x="110" y="188" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" fill="#7c6cf0">&lt;/&gt;</text>
+              <rect x="45" y="220" width="130" height="10" rx="5" fill="#0f172a" opacity="0.92"/>
+
+              <!-- floating code lines -->
+              <rect x="70" y="70" width="60" height="6" rx="3" fill="#ffffff" opacity="0.85"/>
+              <rect x="70" y="84" width="40" height="6" rx="3" fill="#ffffff" opacity="0.6"/>
+              <rect x="70" y="98" width="50" height="6" rx="3" fill="#ffffff" opacity="0.6"/>
+
+              <!-- terminal dots -->
+              <circle cx="66" cy="56" r="4" fill="#ff5f56"/>
+              <circle cx="80" cy="56" r="4" fill="#ffbd2e"/>
+              <circle cx="94" cy="56" r="4" fill="#27c93f"/>
+              <rect x="55" y="46" width="110" height="66" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="about-copy reveal">
+        <div class="section-tag mono">// meet the founder</div>
+        <h2>Hi, I'm <span class="accent">Affaq</span></h2>
+        <p>I started Code With Affaq to bridge the gap between theoretical learning and real-world software engineering. Developers don't become industry-ready by watching tutorials alone — they get there by building real projects, solving real problems, and learning through practical experience. That's the philosophy behind everything we teach.</p>
+        <p>Based in Islamabad, I'm building this into one of Pakistan's strongest developer communities — a place to learn, collaborate, and confidently launch a career in tech.</p>
+        <a href="https://www.linkedin.com/company/code-with-affaq/posts/?feedView=all" target="_blank" rel="noopener" class="btn btn-outline">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
   <!-- COMING SOON -->
   <section id="soon">
     <div class="section-head reveal">
@@ -182,6 +284,62 @@
         <span class="soon-tag">Planned</span>
         <h3>📌 Job & Internship Board</h3>
         <p>A curated board connecting our community with hiring partners.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-head reveal">
+      <div class="section-tag mono">// faq</div>
+      <h2>Common <span class="accent">Questions</span></h2>
+      <p>Everything you need to know before getting started.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-question">
+          Are the courses actually free?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes — all course content is published free on our YouTube channel. There's no paywall to access the tutorials.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I apply for the internship program?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Start by working through our free tracks and building a small portfolio. Then reach out via WhatsApp or LinkedIn to get considered — see the Internship section above for the full process.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I get a certificate after finishing a course?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, certificates are awarded for completed course tracks and for the internship program — something you can add to your resume and LinkedIn profile.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          Do I need prior programming experience?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>No — our tracks are built to take you from fundamentals to job-ready, whether you're a complete beginner or sharpening existing skills.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          How do I stay updated on new features and courses?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Subscribe on YouTube and follow us on Instagram, LinkedIn, or TikTok — new tutorials, hackathons, and features are announced there first.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -211,22 +369,6 @@
 
 <footer>
   <div class="container">
-    <div class="footer-inner">
-      <div class="logo">Code With <span>Affaq</span></div>
-      <ul class="footer-links">
-        <li><a href="#offer">Courses</a></li>
-        <li><a href="#internship">Internship</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <ul class="footer-links">
-        <li><a href="https://www.youtube.com/@affaqkhan020" target="_blank" rel="noopener">YouTube</a></li>
-        <li><a href="https://www.linkedin.com/company/code-with-affaq/posts/?feedView=all" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.instagram.com/affaqkhan020/" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://whatsapp.com/channel/0029Vb78yF0IiRp2QR1pkx02" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="https://www.tiktok.com/@affaqkhan020" target="_blank" rel="noopener">TikTok</a></li>
-      </ul>
-    </div>
     <div class="footer-bottom">© 2026 Code With Affaq. Learn. Build. Get Hired.</div>
   </div>
 </footer>
