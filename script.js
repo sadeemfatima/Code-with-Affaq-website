@@ -1,4 +1,4 @@
-// ---------- Mobile nav toggle ----------
+
 const hamburger = document.getElementById('hamburger');
 const navLinks = document.getElementById('navLinks');
 
@@ -11,50 +11,34 @@ navLinks.querySelectorAll('a').forEach(link => {
   link.addEventListener('click', () => navLinks.classList.remove('open'));
 });
 
-// ---------- Terminal typing effect ----------
-const terminalBody = document.getElementById('terminalBody');
+// ---------- Hero visual entrance ----------
+const heroVisual = document.querySelector('.hero-visual');
+if (heroVisual) {
+  requestAnimationFrame(() => heroVisual.classList.add('is-visible'));
+}
 
-const terminalLines = [
-  { text: '$ whoami', cls: 'line' },
-  { text: 'code-with-affaq', cls: 'str' },
-  { text: '', cls: 'line' },
-  { text: '$ node career.js', cls: 'line' },
-  { text: "<span class='kw'>const</span> <span class='fn'>developer</span> = {", cls: 'line' },
-  { text: "&nbsp;&nbsp;learns: <span class='str'>'by building'</span>,", cls: 'line' },
-  { text: "&nbsp;&nbsp;ships: <span class='str'>'real projects'</span>,", cls: 'line' },
-  { text: "&nbsp;&nbsp;gets: <span class='str'>'hired'</span>", cls: 'line' },
-  { text: '};', cls: 'line' },
-];
+// ---------- FAQ accordion ----------
+const faqItems = document.querySelectorAll('.faq-item');
 
-function typeTerminal() {
-  terminalBody.innerHTML = '';
-  let lineIndex = 0;
+faqItems.forEach(item => {
+  const question = item.querySelector('.faq-question');
+  const answer = item.querySelector('.faq-answer');
 
-  function nextLine() {
-    if (lineIndex >= terminalLines.length) {
-      const cursor = document.createElement('span');
-      cursor.className = 'cur';
-      terminalBody.appendChild(cursor);
-      return;
+  question.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+
+    // close all other items (single-open accordion)
+    faqItems.forEach(other => {
+      other.classList.remove('open');
+      other.querySelector('.faq-answer').style.maxHeight = null;
+    });
+
+    if (!isOpen) {
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
     }
-    const lineData = terminalLines[lineIndex];
-    const lineEl = document.createElement('div');
-    lineEl.className = lineData.cls;
-    lineEl.innerHTML = lineData.text.length ? lineData.text : '&nbsp;';
-    terminalBody.appendChild(lineEl);
-    lineIndex++;
-    setTimeout(nextLine, lineData.text.length ? 220 : 80);
-  }
-
-  nextLine();
-}
-
-// run once page is ready; re-run if terminal scrolls into view (in case JS loads late)
-if (document.readyState === 'complete' || document.readyState === 'interactive') {
-  typeTerminal();
-} else {
-  document.addEventListener('DOMContentLoaded', typeTerminal);
-}
+  });
+});
 
 // ---------- Scroll reveal ----------
 const revealEls = document.querySelectorAll('.reveal');
